@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cricket Zone Official</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #06150e;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 15px 10px;
+}
+
+.container {
+    width: 100%;
+    max-width: 390px;
+    background: linear-gradient(160deg,#174b30,#071a11);
+    border: 1px solid #3a8050;
+    border-radius: 23px;
+    padding: 25px 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #0008;
+}
+
+.tag {
+    display: inline-block;
+    background: #d9ff3f;
+    color: #10271b;
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 20px 0 8px;
+    color: white;
+}
+
+.subtitle {
+    color: #b9d9c3;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ROUND IMAGE */
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #d9ff3f;
+    margin: 22px auto 14px;
+    overflow: hidden;
+    background: #254b35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px #d9ff3f44;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.profile span {
+    font-size: 55px;
+}
+
+/* IMAGE UPLOAD */
+
+.upload-btn {
+    display: inline-block;
+    background: #d9ff3f;
+    color: #10271b;
+    padding: 11px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 22px;
+}
+
+.upload-btn:hover {
+    background: white;
+}
+
+#imageUpload {
+    display: none;
+}
+
+.image-info {
+    font-size: 11px;
+    color: #b8d5c0;
+    margin-top: -12px;
+    margin-bottom: 22px;
+}
+
+/* MAIN CONTENT */
+
+h2 {
+    color: #d9ff3f;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #d3e6d8;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* FEATURES */
+
+.features {
+    background: #ffffff0d;
+    border: 1px solid #ffffff18;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.features p {
+    color: #e5f2e8;
+    font-size: 14px;
+    margin: 13px 0;
+}
+
+/* TELEGRAM BUTTON */
+
+.join-btn {
+    display: block;
+    width: 100%;
+    background: #229ed9;
+    color: white;
+    text-decoration: none;
+    padding: 16px 10px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background: #1688bd;
+}
+
+/* FOOTER */
+
+.footer {
+    color: #a9c7b2;
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 22px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:360px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .profile {
+        width: 135px;
+        height: 135px;
+    }
+
+    .container {
+        padding: 22px 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <span class="tag">
+        🏏 OFFICIAL CRICKET COMMUNITY
+    </span>
+
+    <h1>CRICKET ZONE</h1>
+
+    <p class="subtitle">
+        Welcome To Our Official Cricket Telegram Channel
+    </p>
+
+    <!-- CIRCLE IMAGE -->
+
+    <div class="profile">
+        <span id="defaultIcon">🏏</span>
+        <img id="previewImage" alt="Cricket Logo">
+    </div>
+
+    <!-- SELECT JPEG / JPG / PNG IMAGE -->
+
+    <label for="imageUpload" class="upload-btn">
+        📷 ADD YOUR IMAGE
+    </label>
+
+    <input
+        type="file"
+        id="imageUpload"
+        accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+    >
+
+    <p class="image-info" id="imageStatus">
+        Select a JPEG or JPG image from your device
+    </p>
+
+    <h2>CRICKET UPDATES</h2>
+
+    <p class="description">
+        Cricket News, Match Updates, Team Information
+        aur Cricket Discussion ke liye hamare
+        Telegram Channel se judein.
+    </p>
+
+    <div class="features">
+        <p>🏏 Latest Cricket News</p>
+        <p>📊 Match Analysis</p>
+        <p>📅 Cricket Match Schedule</p>
+        <p>📰 Important Updates</p>
+        <p>👥 Cricket Community</p>
+    </div>
+
+    <!-- TELEGRAM LINK -->
+
+    <a
+        class="join-btn"
+        href="https://t.me/YOUR_CHANNEL"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        ✈ JOIN TELEGRAM CHANNEL
+    </a>
+
+    <p class="footer">
+        Stay Updated • Stay Connected
+        <br><br>
+        © 2026 Cricket Zone
+    </p>
+
+</div>
+
+<!-- IMAGE PREVIEW SCRIPT -->
+
+<script>
+const imageUpload = document.getElementById("imageUpload");
+const previewImage = document.getElementById("previewImage");
+const defaultIcon = document.getElementById("defaultIcon");
+const imageStatus = document.getElementById("imageStatus");
+
+let previousImageURL = null;
+
+imageUpload.addEventListener("change", function() {
+
+    const file = this.files[0];
+
+    if (!file) return;
+
+    const validTypes = ["image/jpeg", "image/png"];
+
+    if (!validTypes.includes(file.type)) {
+        alert("Please select a JPEG, JPG or PNG image!");
+        this.value = "";
+        return;
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+        alert("Image size must be below 5 MB!");
+        this.value = "";
+        return;
+    }
+
+    if (previousImageURL) {
+        URL.revokeObjectURL(previousImageURL);
+    }
+
+    previousImageURL = URL.createObjectURL(file);
+
+    previewImage.src = previousImageURL;
+    previewImage.style.display = "block";
+    defaultIcon.style.display = "none";
+
+    imageStatus.innerText = "✓ Image successfully selected";
+
+});
+</script>
+
+</body>
+</html>
